@@ -1,7 +1,7 @@
 {
   "product": "MoRaj Folio",
-  "version": "1.8.4",
+  "version": "1.8.5",
   "url": "https://enochessoun-ops.github.io/moraj-ledger/",
-  "notes": "The amount on an invoice line can now be typed on a new or draft invoice. When a bill typed in wrongly from the paper bill book is cancelled and entered again, it can keep the paper bill's own number; the cancelled entry becomes -X and stays in the books. Take a backup first: Setup, Backup, Back up now. No upgrade of the books: backups move freely between 1.7.0 and 1.8.4. Update the main computer first.",
+  "notes": "Spoilt paper bills: a leaf crossed out or cancelled on paper is recorded under Invoices, Spoilt paper bills, so its number is accounted for. A sale never billed at the time is billed with the tick Sale found late and a note; it prints \"Late bill for supplies of ...\" and is listed in the report Bills found late. With a second person approving, Wrong amount or Wrong number in Bills to check leaves the corrected bill as a draft once the cancellation is approved. The books are upgraded when the app opens (data version 26), and a backup made by 1.8.5 cannot be restored on 1.8.4 or earlier. Take a backup first: Setup, Backup, Back up now. Update the main computer first.",
   "releasedAt": "2026-12-05"
 }
