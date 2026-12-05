@@ -1,7 +1,7 @@
 {
   "product": "MoRaj Folio",
-  "version": "1.8.3",
+  "version": "1.8.4",
   "url": "https://enochessoun-ops.github.io/moraj-ledger/",
-  "notes": "PRESENT MODE: the Present button in the top bar (or F11; Cmd Shift F on a Mac) shows a screen to a meeting: full screen, large text, the menu tucked away; Menu calls it back, Esc leaves. Sharing an old bill between revenue centres now keeps what its lines say, and putting a shared bill under one centre moves every line. Take a backup first: Setup, Backup, Back up now. No upgrade of the books: backups move freely between 1.7.0 and 1.8.3. Update the main computer first.",
-  "releasedAt": "2026-11-17"
+  "notes": "The amount on an invoice line can now be typed on a new or draft invoice. When a bill typed in wrongly from the paper bill book is cancelled and entered again, it can keep the paper bill's own number; the cancelled entry becomes -X and stays in the books. Take a backup first: Setup, Backup, Back up now. No upgrade of the books: backups move freely between 1.7.0 and 1.8.4. Update the main computer first.",
+  "releasedAt": "2026-12-05"
 }
