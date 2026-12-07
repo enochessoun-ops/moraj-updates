@@ -1,7 +1,7 @@
 {
   "product": "MoRaj Finance Multi",
-  "version": "0.6.166",
+  "version": "0.6.167",
   "url": "https://github.com/enochessoun-ops/moraj-finance-multi/releases/latest",
-  "notes": "THE BACKGROUND IS STILL BY DEFAULT. The moving background kept the computer busy even while the app sat idle and made the app feel slow, so Animation now starts on Still, and anyone with Gentle or Full saved is switched to Still once. The top-bar weather icon no longer moves, and any motion pauses while the window is not in front. The weather picture still changes through the day. To bring the motion back, open the weather in the top bar, choose Appearance & environment, and set Animation to Gentle or Full. On a Mac with Apple Silicon, install the arm64 file; the other Mac file is for Intel Macs and runs slower through Rosetta. No database changes.",
-  "releasedAt": "2026-12-02"
+  "notes": "THE DASHBOARD WEATHER ICON IS STILL TOO. Version 0.6.166 made the background still and stopped the top-bar weather icon, but the icon in the Dashboard's greeting line kept moving when Animation was set to Gentle or Full. Now both icons are still at every setting. On a Mac with Apple Silicon, install the arm64 file; the other Mac file is for Intel Macs and runs slower through Rosetta. No database changes.",
+  "releasedAt": "2026-12-07"
 }
