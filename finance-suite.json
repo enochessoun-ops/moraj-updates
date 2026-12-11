@@ -1,7 +1,7 @@
 {
   "product": "MoRaj Ledger",
-  "version": "0.8.160",
+  "version": "0.8.161",
   "url": "https://github.com/enochessoun-ops/moraj-ledger-downloads/releases/latest",
-  "notes": "WHO APPROVES, WRITE-OFF APPROVAL, SUPPLIER PAYMENT RUNS, JOURNALS THAT REVERSE THEMSELVES, CHEQUES PAID IN PARTS. Under Users, an administrator now ticks who may approve, and a voucher never needs more approvals than there are people to give them; if you are the only one who may approve, you can approve alone and the record says so. Bad-debt write-offs and supplier payment runs need a second person, a journal can reverse itself on a set date, and a sure bank match needs both the cheque number and the amount. Whoever changes a supplier's bank details cannot approve a payment to that supplier until another approver has. Bank charges can be matched with their cheque and posted from Bank Statements. This release changes the database: take a backup first (Backup & Export, Back up the database now), and post or cancel any approved staff-advance retirement that has not been posted. On a Mac with Apple Silicon, install the arm64 file; the other Mac file is for Intel Macs and runs slower through Rosetta.",
-  "releasedAt": "2026-12-09"
+  "notes": "INVOICE TAX LINES, FASTER POSTING, SAFER SAME-MOMENT WORK. The printed and emailed invoice now shows VAT 15%, NHIL 2.5% and GETFund levy 2.5% as separate lines, with the customer's TIN and the time of supply; the amounts are unchanged. Books with a long history post vouchers and register cheques faster. Two people working at the same moment can no longer post into a period just closed, match one cheque twice, or overwrite each other's draft voucher. The User Guide asks which setup you are and shows what applies. This release changes the database: take a backup first (Backup & Export, Back up the database now). On a Mac with Apple Silicon, install the arm64 file; the other Mac file is for Intel Macs and runs slower through Rosetta.",
+  "releasedAt": "2026-12-11"
 }
