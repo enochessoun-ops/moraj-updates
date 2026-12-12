@@ -1,7 +1,7 @@
 {
   "product": "MoRaj Finance Multi",
-  "version": "0.7.1",
+  "version": "0.7.2",
   "url": "https://github.com/enochessoun-ops/moraj-finance-multi/releases/latest",
-  "notes": "THE NETWORKED EDITION. One computer, the books server, can now keep the books of every company, and staff computers pair with it over the office network to work on the same books. Working on one computer is unchanged. At the server window, changes need a firm administrator signed in; a firm administrator who forgets the staff-list password can set a new one with a code e-mailed from the server or a saved recovery code; and Firm staff adds Remove from firm and Make firm administrator. The printed invoice shows VAT, NHIL and GETFund levy separately. On a Mac, allow Local Network when macOS asks, or the app cannot find a books server. This release changes the database: take a backup first (Backup & Export, Back up the database now). On a Mac with Apple Silicon, install the arm64 file; the other Mac file is for Intel Macs and runs slower through Rosetta.",
-  "releasedAt": "2026-12-11"
+  "notes": "EASIER USER GUIDE, NEW ICONS, BOOKS SERVER SHORTCUT. Each step in the User Guide starts with a short version, with less common cases under More about this, and the topic list stays in view while you read. The app has a new icon. The books server has its own: on Windows a MoRaj Books Server shortcut in the Start menu, on a Mac a MoRaj Books Server launcher in the disk image to drag to Applications. A new books server keeps its data in its own folder, so it can run on the same computer as the ordinary app; a server set up with 0.7.1 keeps its folder. No database changes from 0.7.1. On a Mac with Apple Silicon, install the arm64 file; the other Mac file is for Intel Macs and runs slower through Rosetta.",
+  "releasedAt": "2026-12-12"
 }
