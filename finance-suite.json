@@ -1,7 +1,7 @@
 {
   "product": "MoRaj Ledger",
-  "version": "0.8.161",
+  "version": "0.8.162",
   "url": "https://github.com/enochessoun-ops/moraj-ledger-downloads/releases/latest",
-  "notes": "INVOICE TAX LINES, FASTER POSTING, SAFER SAME-MOMENT WORK. The printed and emailed invoice now shows VAT 15%, NHIL 2.5% and GETFund levy 2.5% as separate lines, with the customer's TIN and the time of supply; the amounts are unchanged. Books with a long history post vouchers and register cheques faster. Two people working at the same moment can no longer post into a period just closed, match one cheque twice, or overwrite each other's draft voucher. The User Guide asks which setup you are and shows what applies. This release changes the database: take a backup first (Backup & Export, Back up the database now). On a Mac with Apple Silicon, install the arm64 file; the other Mac file is for Intel Macs and runs slower through Rosetta.",
-  "releasedAt": "2026-12-11"
+  "notes": "EASIER USER GUIDE, NEW ICON. Each step in the User Guide starts with a short version, with less common cases under More about this; the topic list stays in view while you read; Which setup are you? shows a card for each setup. MoRaj Ledger has a new icon. No database changes from 0.8.161. Coming from 0.8.160 or earlier, take a backup first (Backup & Export, Back up the database now), because 0.8.161 changed the database. On a Mac with Apple Silicon, install the arm64 file; the other Mac file is for Intel Macs and runs slower through Rosetta.",
+  "releasedAt": "2026-12-12"
 }
